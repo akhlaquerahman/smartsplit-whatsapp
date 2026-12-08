@@ -1,0 +1,24 @@
+{
+  "name": "smartsplit-whatsapp-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone persistent WhatsApp Baileys bridge for SmartSplit (Render-ready with MongoDB session persistence)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.1.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "helmet": "^8.2.0",
+    "mongoose": "^9.4.1",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4"
+  }
+}
